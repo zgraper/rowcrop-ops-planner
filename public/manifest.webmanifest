@@ -1,0 +1,9 @@
+{
+  "name": "RowCrop Ops Planner",
+  "short_name": "RowCrop Ops",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2ecdd",
+  "theme_color": "#2f4f2f",
+  "description": "Mobile-first field operations planning and records for corn and soybean farms."
+}

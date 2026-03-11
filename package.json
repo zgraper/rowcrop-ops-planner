@@ -1,0 +1,11 @@
+{
+  "name": "rowcrop-ops-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "start": "node src/server.mjs",
+    "test": "node test/run-tests.mjs"
+  }
+}
